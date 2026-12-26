@@ -2177,7 +2177,7 @@ body.detail-open .proc-step{animation:none}
 
   function bookingMessage(){
     var name = nameInput.value.trim();
-    var who = name ? (state.petPhrase + ", o(a) " + name) : state.petPhrase;
+    var who = name ? (state.petPhrase + " " + name) : state.petPhrase;
     if (state.servico === "produtos") {
       return "Olá, Sunny Pet! Quero pedir produtos para " + who + " com entrega, de preferência " + state.periodo + ". Vocês me passam as opções e valores?";
     }
